@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1> Hi, I'm Sean 👋 </h1>
 
-<!--
-**sihyeonseo/sihyeonseo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  Aspiring <strong>Data Scientist</strong> and <strong>AI Enthusiast</strong>.<br>
+  Passionate about turning data into insights and building intelligent systems.
+</p>
 
-Here are some ideas to get you started:
+<p>
+  🌐 Check out my personal website: <a href="https://ssean.store">ssean.store</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2> 🛠️ My Tech Stack </h2>
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=ffffff)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=ffffff)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
