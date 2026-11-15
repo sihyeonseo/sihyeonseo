@@ -6,7 +6,7 @@
 </p>
 
 <p>
-  🌐 Check out my personal website: <a href="https://ssean.store">ssean.store</a>
+  🌐 Check out my personal website: <a href="https://tlgus.store">tlgus.store</a>
 </p>
 
 <h2> 🛠️ My Tech Stack </h2>
