@@ -15,3 +15,7 @@
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=ffffff)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
+
+<div align="center">
+  <img src="./assets/christmas-tree.svg" width="640" alt="Animated ASCII Christmas tree" />
+</div>
