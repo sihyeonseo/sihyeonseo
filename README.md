@@ -17,5 +17,5 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
 
 <div align="center">
-  <img src="./assets/christmas-tree.svg" width="640" alt="Animated ASCII Christmas tree" />
+  <img src="./assets/never-cease-to-grow.svg" width="960" alt="自强不息 — Never cease to grow" />
 </div>
