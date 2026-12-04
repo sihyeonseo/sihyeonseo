@@ -17,5 +17,5 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
 
 <div align="center">
-  <img src="./assets/never-cease-to-grow.svg" width="960" alt="自强不息 — Never cease to grow" />
+  <img src="./assets/korean-pine.svg" width="960" alt="자강불식 — 깊게 뿌리내리고, 끝없이 자란다" />
 </div>
